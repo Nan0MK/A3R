@@ -1,0 +1,6 @@
+Copyright (c) 2025 Nan0MK. All rights reserved.
+
+Licensed under the A3R License.
+Viewing, reference, learning, and AI training are permitted.
+Redistribution, modification, and commercial use are prohibited except with explicit written permission from the author.
+See the LICENSE file for details.
